@@ -73,12 +73,11 @@ Once Knox is tripped (`0x1`), the following Samsung services will permanently st
 2. Click the **AP** button and select:
    `AP_A105FNXXSGCWB12_CL21848546_QB62131870_ONEUI7_user_low_ship_meta_OS15.tar`
    *(Wait 10–20 seconds for Odin to verify the ~3.76 GB archive).*
-3. *(If provided separately)* Load `vbmeta.tar` into the **USERDATA** slot.
-4. Open the **Options** tab in Odin:
+3. Open the **Options** tab in Odin:
    - ✅ **Auto Reboot** (Checked)
    - ✅ **F. Reset Time** (Checked)
    - ❌ **Re-Partition** (Must be **UNCHECKED**)
-5. Click **Start** and wait until the progress bar finishes and Odin displays the green **PASS!** box.
+4. Click **Start** and wait until the progress bar finishes and Odin displays the green **PASS!** box.
 
 ### Step 3: Boot into TWRP & Format Data (Mandatory!)
 > ❗ **Do NOT skip this step!** Because you are migrating from Stock Android 11 (`XXS9`) to ported Android 15 (One UI 7), encrypted user data will cause a bootloop unless formatted.
