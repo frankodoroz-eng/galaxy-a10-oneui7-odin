@@ -45,7 +45,7 @@ Once Knox is tripped (`0x1`), the following Samsung services will permanently st
 
 ## ✨ What's Included in This Package
 - **One UI 7 (Android 15) System:** Based on the Galaxy S21 5G One UI 7 Port (*The Winner's Cloud*).
-- **Equiknox Kernel (`boot.img`):** Unlocks full **Exynos 7904 (`universal7904`) CPU clock speeds** on the Exynos 7884B (removing Samsung's factory clock cap on both BIG and LITTLE cores for significantly smoother performance).
+- **Equinox Kernel (`boot.img`):** Unlocks full **Exynos 7904 (`universal7904`) CPU clock speeds** on the Exynos 7884B (removing Samsung's factory clock cap on both BIG and LITTLE cores for significantly smoother performance).
 - **Pre-installed TWRP 3.7.0 (`recovery.img`):** Built directly into the `AP` tar — no need to flash custom recovery separately.
 - **Patched `param.bin`:** Removes all annoying *"Bootloader is unlocked"* / *"Software integrity"* warning screens for a clean, stock-like boot splash.
 - **Unrooted out of the box:** No pre-installed root solution (patch `boot.img` manually with Magisk, APatch, or KernelSU if needed).
@@ -101,11 +101,7 @@ Once Knox is tripped (`0x1`), the following Samsung services will permanently st
 
 ---
 
-## ☕ Support the Young Developer
 This Odin-flashable repack was built by my **13-year-old son**, who enjoys bringing old Samsung devices back to life (he also recently revived a Galaxy Tab 4 `SM-T335` with `/e/OS` Android 11, and converted this One UI 7 port into an all-in-one Odin package with TWRP 3.7.0 and a patched `param.bin`).
-
----
-
 The ROM is completely **free for everyone**, and all original credits belong to the base ROM and kernel developers listed below.
 
 ---
